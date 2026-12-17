@@ -1,5 +1,5 @@
 
-# Methodology — Методология проекта
+# Methodology
 
 ## Общий подход
 
